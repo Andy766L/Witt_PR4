@@ -76,4 +76,3 @@ struct NewsWidgets: Widget {
         .description("This is an example widget.")
     }
 }
-
